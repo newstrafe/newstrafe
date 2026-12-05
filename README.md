@@ -1,6 +1,20 @@
-## Hi there, I'm Andrew aka newstrafe/nyx/tether/hydra/decay/aurora/amethyst/talis/bounty/token/fucking elizabeth the third, okay whatever here is a fun fact about me!
-> i exist
-# what am i proud of
-shrimple & fentanyl ig
+## Hi there, I'm Andrew
 
-my current most up-to-date name is `bounty`.
+### aliases
+> newstrafe
+> nyx
+> tether
+> hydra
+> decay
+> talis
+> token
+> bounty
+> fucking elizabeth the third
+
+### extremely funny fact about me
+> i exist
+
+### what makes me proud to live breathe and enjoy being a DVEELOPER (HACKING)
+> shrimple & fentanyl ig
+
+**my current most up-to-date name is** `bounty`.

@@ -1,4 +1,4 @@
-## Hi there, I'm Andrew
+## Hi there, I'm ~~Andrew~~ Ray
 
 ### aliases
 > newstrafe
